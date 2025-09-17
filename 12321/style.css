@@ -1,0 +1,184 @@
+/* Общие стили */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4; /* Светлый фон */
+  color: #333; /* Темный текст */
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+  overflow: hidden; /* Для корректного отображения плавающих элементов */
+  padding: 20px;
+}
+
+/* Заголовки */
+h1, h2, h3 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+h1 {
+  font-size: 2.5em;
+  text-align: center; /* Центрирование главного заголовка */
+}
+
+h2 {
+  font-size: 2em;
+  margin-top: 20px;
+}
+
+/* Стили для ссылок */
+a {
+  color: #007bff; /* Синий цвет ссылок */
+  text-decoration: none;
+}
+
+a:hover {
+  color: #0056b3; /* Более темный синий при наведении */
+  text-decoration: underline; /* Подчеркивание при наведении */
+}
+
+/* Меню навигации */
+nav {
+  background-color: #333;
+  color: #fff;
+  padding: 10px 0;
+  text-align: center; /* Центрирование элементов меню */
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 20px;
+}
+
+nav a {
+  color: #fff;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ccc; /* Более светлый цвет при наведении */
+}
+
+/* Карточки лекций */
+.lecture-card {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  padding: 20px;
+  transition: box-shadow 0.3s ease; /* Плавная анимация для box-shadow */
+}
+
+.lecture-card:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.lecture-card h3 {
+  margin-top: 0;
+}
+
+.lecture-card p {
+  margin-bottom: 10px;
+}
+
+/* Кнопки */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none; /* Убираем подчеркивание у ссылок, которые выглядят как кнопки */
+  font-weight: bold;
+  transition: background-color 0.3s ease; /* Плавная анимация для background-color */
+}
+
+.btn:hover {
+  background-color: #0056b3;
+}
+
+/* Секция с информацией о лекции */
+.lecture-info {
+  margin-top: 20px;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.lecture-info h2 {
+    margin-top: 0;
+}
+
+/* Футер */
+footer {
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 10px 0;
+  margin-top: 30px;
+}
+
+/* Медиа-запросы для адаптивности */
+@media (max-width: 768px) {
+  .container {
+    width: 95%;
+    padding: 10px;
+  }
+
+  h1 {
+    font-size: 2em;
+  }
+
+  nav ul li {
+    display: block; /* Элементы меню становятся блочными на маленьких экранах */
+    margin: 10px 0;
+  }
+}
+
+/* Дополнительные стили для конкретных элементов (если необходимо) */
+/* Например, для изображений */
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px; /* Закругление углов изображений */
+}
+
+/* Стили для форм (если есть) */
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box; /* Чтобы padding не влиял на ширину элемента */
+}
+
+/* Стили для списков */
+ul, ol {
+  margin-left: 20px; /* Отступ для списков */
+}
+
+/* Классы для удобства */
+.text-center {
+  text-align: center;
+}
+
+.mt-20 {
+  margin-top: 20px;
+}

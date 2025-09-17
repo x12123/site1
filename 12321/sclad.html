@@ -1,0 +1,142 @@
+> ChatGPT + Midjourney | GPT-5:
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Лекция Многое о HTML</title>
+  <style>
+    body { font-family: Arial, sans-serif; background:#f4f7fb; color:#222; margin:0; padding:0; }
+    header { background:#0b5; color:#fff; padding:20px; }
+    main { max-width:1000px; margin:20px auto; background:#fff; padding:20px; box-shadow:0 2px 8px rgba(0,0,0,.08); }
+    h1,h2,h3 { margin:0 0 10px 0; }
+    nav ul { margin:8px 0 16px 20px; }
+    section { margin-bottom:16px; padding-bottom:12px; border-bottom:1px solid #e8eef3; }
+    pre { background:#0f1724; color:#dbeafe; padding:12px; overflow-x:auto; border-radius:4px; }
+    code { font-family: Menlo, Monaco, monospace; font-size:13px; }
+    .grid { display:flex; gap:12px; flex-wrap:wrap; }
+    .card { flex:1 1 300px; border:1px solid #e6eef5; padding:12px; border-radius:6px; background:#fbfeff; }
+    footer { text-align:center; color:#666; font-size:13px; padding:12px 0; }
+    @media (max-width:720px) { main { margin:12px; } .grid { flex-direction:column; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Лекция Многое о HTML</h1>
+    <p>Краткий обзор основ, структуры, семантики, форм и лучшей практики</p>
+  </header>
+
+  <main>
+    <nav>
+      Содержание
+      <ul>
+        <li>Введение</li>
+        <li>Структура документа</li>
+        <li>Семантические элементы</li>
+        <li>Формы и ввод данных</li>
+        <li>Медиа и графика</li>
+        <li>Доступность и SEO</li>
+        <li>Советы и ресурсы</li>
+      </ul>
+    </nav>
+
+    <section>
+      <h2>Введение</h2>
+      <p>HTML — язык разметки для создания структуры веб-страниц. Он описывает содержание с помощью элементов и атрибутов. Современный HTML5 добавляет семантику, мультимедиа, API и улучшенную поддержку форм.</p>
+    </section>
+
+    <section>
+      <h2>Структура документа</h2>
+      <p>Минимальная структура</p>
+      <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="ru"&gt;
+  &lt;head&gt;
+    &lt;meta charset="utf-8"&gt;
+    &lt;meta name="viewport" content="width=device-width,initial-scale=1"&gt;
+    &lt;title&gt;Заголовок страницы&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Привет, мир&lt;/h1&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+      <p>head содержит метаданные, body — видимое содержание. Используйте корректную кодировку и адаптивную вьюпорт мета-тег.</p>
+    </section>
+
+    <section>
+      <h2>Семантические элементы</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>header</h3>
+          <p>Верхняя часть страницы или секции, обычно содержит навигацию и заголовки.</p>
+        </div>
+        <div class="card">
+          <h3>nav</h3>
+          <p>Блок навигационных ссылок.</p>
+        </div>
+        <div class="card">
+          <h3>main</h3>
+          <p>Основное содержание страницы, единственный элемент main на странице.</p>
+        </div>
+        <div class="card">
+          <h3>article</h3>
+          <p>Самостоятельная единица контента, пригодная для распространения.</p>
+        </div>
+        <div class="card">
+          <h3>section</h3>
+          <p>Раздел документа, объединяющий контент по теме.</p>
+        </div>
+        <div class="card">
+          <h3>aside</h3>
+          <p>Второстепенный контент, например боковая панель.</p>
+        </div>
+        <div class="card">
+          <h3>footer</h3>
+          <p>Нижняя часть страницы или секции, содержит авторские права и ссылки.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Формы и ввод данных</h2>
+      <p>HTML предоставляет элементы для ввода: input, textarea, select, button и атрибуты валидации.</p>
+      <pre><code>&lt;form action="/submit" method="post"&gt;
+  &lt;label&gt;Email&lt;input type="email" name="email" required&gt;&lt;/label&gt;
+  &lt;label&gt;Пароль&lt;input type="password" name="pwd" minlength="8" required&gt;&lt;/label&gt;
+  &lt;button type="submit"&gt;Отправить&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+
+> ChatGPT + Midjourney | GPT-5:
+<p>Используйте семантические label для доступности и встроенную валидацию браузера.</p>
+    </section>
+
+    <section>
+      <h2>Медиа и графика</h2>
+      <ul>
+        <li>Изображения: &lt;img src alt width height&gt; — всегда указывайте alt</li>
+        <li>Векторная графика: &lt;svg&gt; — масштабируемая и доступная</li>
+        <li>Видео и аудио: &lt;video controls&gt; и &lt;audio controls&gt; — обеспечивайте альтернативы и субтитры</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Доступность и SEO</h2>
+      <p>Используйте правильную семантику, alt для изображений, aria-атрибуты при необходимости, логическую структуру заголовков и метаданные для поисковых систем.</p>
+    </section>
+
+    <section>
+      <h2>Советы и ресурсы</h2>
+      <ul>
+        <li>Структурируйте контент семантически</li>
+        <li>Проверяйте валидность на validator.w3.org</li>
+        <li>Оптимизируйте изображения и используйте современные форматы (WebP, AVIF)</li>
+        <li>Изучайте HTML, CSS и JavaScript вместе для создания интерактивных страниц</li>
+        <li>Ресурсы MDN Web Docs, W3C, WHATWG</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Этот пример — компактная лекция о HTML. Адаптируйте и расширяйте под ваши задачи.</p>
+    </footer>
+  </main>
+</body>
+</html>
